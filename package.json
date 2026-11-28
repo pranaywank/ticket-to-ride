@@ -1,0 +1,12 @@
+{
+  "name": "iron-meridian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Iron Meridian — Europa online railway board game",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
